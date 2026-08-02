@@ -138,8 +138,8 @@ How It Works
 
 Requirements
 
-Your gamemode must have these variables/functions:
-
+```
+Your gamemode must have these variables/functions :
 · PlayerData[playerid][pPosmanSidejob] - Integer
 · PlayerData[playerid][pAdmin] - Integer
 · PlayerData[playerid][pMaskOn] - Boolean
@@ -151,7 +151,7 @@ Your gamemode must have these variables/functions:
 · SetEngineStatus() - Vehicle engine control
 · RandomEx() - Random number generator
 · JOB_SLOT - Attached object slot constant
-
+```
 
 Credits
 
