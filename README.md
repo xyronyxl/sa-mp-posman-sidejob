@@ -3,20 +3,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SA--MP-0.3.7-000000?style=flat-square&logo=rocket&logoColor=white" alt="SA-MP" />
-  <img src="https://img.shields.io/badge/Pawn-000000?style=flat-square&logo=pawn&logoColor=white" alt="Pawn" />
-  <img src="https://img.shields.io/badge/MySQL-R41+-00758F?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/YSI-4.0-FF6B00?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cGF0aCBkPSJNMzIgMkMxNS40IDIgMiAxNS40IDIgMzJzMTMuNCAzMCAzMCAzMCAzMC0xMy40IDMwLTMwUzQ4LjYgMiAzMiAyem0wIDU2QzE3LjYgNTggNiA0Ni40IDYgMzJTMTcuNiA2IDMyIDZzMjYgMTEuNiAyNiAyNi0xMS42IDI2LTI2IDI2eiIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg==&logoColor=white" alt="YSI" />
-  <img src="https://img.shields.io/badge/Streamer-2.9.1-00FFAA?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjQiLz48cGF0aCBkPSJNMzIgMkwzMiAxME0zMiA1NEwzMiA2Mk0yIDMyTDEwIDMyTTU0IDMyTDYyIDMyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjwvc3ZnPg==&logoColor=white" alt="Streamer" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" alt="Header" />
 </p>
 
-<h1 align="center">
-  Posman Sidejob System
-</h1>
+<h1 align="center">Posman Sidejob System</h1>
 
 <p align="center">
   <b>Complete Postman Delivery System for SA-MP Servers</b>
@@ -24,6 +14,10 @@
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2000&pause=1000&color=FF6B00&center=true&vCenter=true&width=500&lines=Original+Script+%40AufaaaQ;Remake+%26+Recode+%40xyronyxl" alt="Credit Typing" />
+</p>
+
+<p align="center">
+  <img src="https://img.youtube.com/vi/37nT5uTuf4Y/maxresdefault.jpg" width="80%" alt="Preview Video" />
 </p>
 
 
@@ -132,12 +126,14 @@ Configuration
 
 How It Works
 
+```
 1. START    → Press 'H' at posman base (1291.98, -1878.47, 13.55)
 2. DELIVER  → Follow checkpoint markers to delivery boxes
 3. TAKE     → /takepaper near your bike at checkpoint
 4. DROP     → /droppaper near the delivery box
 5. COMPLETE → After 10 deliveries, return to base for payment
 6. BONUS    → Finish all deliveries without quitting for +$5,000
+```
 
 
 Requirements
@@ -156,16 +152,6 @@ Your gamemode must have these variables/functions:
 · RandomEx() - Random number generator
 · JOB_SLOT - Attached object slot constant
 
-
-File Structure
-
-```
-gamemodes/
-└── modules/
-    └── jobs/
-        └── side/
-            └── scriptposman.pwn
-```
 
 Credits
 
@@ -188,15 +174,10 @@ Remake & Recode
 </p>
 
 
-License
-
-This project is open source and available under the MIT License.
-
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
 </p>
 
 <p align="center">
-  Made with by AufaaaQ & xyronyxl
+  Made by AufaaaQ & xyronyxl
 </p>
