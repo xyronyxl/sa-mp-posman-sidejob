@@ -177,7 +177,3 @@ Remake & Recode
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
 </p>
-
-<p align="center">
-  Made by AufaaaQ & xyronyxl
-</p>
