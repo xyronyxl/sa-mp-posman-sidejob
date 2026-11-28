@@ -81,7 +81,7 @@ CREATE TABLE IF NOT EXISTS `posman_news` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
-Installation
+# Installation
 
 1. Place scriptposman.pwn in gamemodes/modules/jobs/side/
 2. Add to your main gamemode:
@@ -91,7 +91,7 @@ Installation
 3. Execute SQL queries above in your database
 4. Compile and run your server
 
-Dependencies
+# Dependencies
 
 Plugin Version Description
 YSI 4.0+ y_hooks for callback handling
@@ -99,7 +99,7 @@ MySQL R41+ Database connectivity
 Streamer Latest Dynamic objects and 3D labels
 Dialog System - For displaying dialogs
 
-Configuration
+# Configuration
 
 ```pawn
 #define MAX_POSMAN_VEHICLE      3    // Max bikes
@@ -124,7 +124,7 @@ How It Works
 Requirements
 
 Your gamemode must have these variables/functions:
-
+```
 · PlayerData[playerid][pPosmanSidejob] - Integer
 · PlayerData[playerid][pAdmin] - Integer
 · PlayerData[playerid][pMaskOn] - Boolean
@@ -136,6 +136,7 @@ Your gamemode must have these variables/functions:
 · SetEngineStatus() - Vehicle engine control
 · RandomEx() - Random number generator
 · JOB_SLOT - Attached object slot constant
+```
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
