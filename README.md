@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=22&duration=3000&pause=500&color=00FFAA&center=true&vCenter=true&width=700&lines=Posman+Sidejob+System;SA-MP+Delivery+Job;Full+Featured+Sidejob;By+%40AufaaaQ" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" alt="Header" />
 </p>
 
@@ -13,13 +9,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2000&pause=1000&color=FF6B00&center=true&vCenter=true&width=500&lines=Original+Script+%40AufaaaQ;Remake+%26+Recode+%40xyronyxl" alt="Credit Typing" />
-</p>
-
-<p align="center">
   <img src="https://img.youtube.com/vi/37nT5uTuf4Y/maxresdefault.jpg" width="80%" alt="Preview Video" />
 </p>
-
 
 ## Features
 
@@ -33,7 +24,6 @@
 | 6 | **Late Fee System** | Penalty for abandoning the job |
 | 7 | **Statistics** | Check your current progress anytime |
 | 8 | **Resign System** | Quit job with cooldown period |
-
 
 ## Commands
 
@@ -91,8 +81,7 @@ CREATE TABLE IF NOT EXISTS `posman_news` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 ```
 
-
-Installation
+# Installation
 
 1. Place scriptposman.pwn in gamemodes/modules/jobs/side/
 2. Add to your main gamemode:
@@ -102,8 +91,7 @@ Installation
 3. Execute SQL queries above in your database
 4. Compile and run your server
 
-
-Dependencies
+# Dependencies
 
 Plugin Version Description
 YSI 4.0+ y_hooks for callback handling
@@ -111,8 +99,7 @@ MySQL R41+ Database connectivity
 Streamer Latest Dynamic objects and 3D labels
 Dialog System - For displaying dialogs
 
-
-Configuration
+# Configuration
 
 ```pawn
 #define MAX_POSMAN_VEHICLE      3    // Max bikes
@@ -123,23 +110,21 @@ Configuration
 #define POSMAN_MAX_PROGRESS     10   // Deliveries needed
 ```
 
-
 How It Works
 
 ```
-1. START    → Press 'H' at posman base (1291.98, -1878.47, 13.55)
-2. DELIVER  → Follow checkpoint markers to delivery boxes
-3. TAKE     → /takepaper near your bike at checkpoint
-4. DROP     → /droppaper near the delivery box
-5. COMPLETE → After 10 deliveries, return to base for payment
-6. BONUS    → Finish all deliveries without quitting for +$5,000
+1. START    -> Press 'H' at posman base (1291.98, -1878.47, 13.55)
+2. DELIVER  -> Follow checkpoint markers to delivery boxes
+3. TAKE     -> /takepaper near your bike at checkpoint
+4. DROP     -> /droppaper near the delivery box
+5. COMPLETE -> After 10 deliveries, return to base for payment
+6. BONUS    -> Finish all deliveries without quitting for +$5,000
 ```
-
 
 Requirements
 
+Your gamemode must have these variables/functions:
 ```
-Your gamemode must have these variables/functions :
 · PlayerData[playerid][pPosmanSidejob] - Integer
 · PlayerData[playerid][pAdmin] - Integer
 · PlayerData[playerid][pMaskOn] - Boolean
@@ -153,27 +138,7 @@ Your gamemode must have these variables/functions :
 · JOB_SLOT - Attached object slot constant
 ```
 
-Credits
-
-Original Script
-©AufaaaQ
-
-Remake & Recode
-©xyronyxl
-
-<p align="center">
-  <a href="https://github.com/AufaaaQ">
-    <img src="https://img.shields.io/badge/GitHub-AufaaaQ-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub AufaaaQ" />
-  </a>
-  <a href="https://github.com/xyronyxl">
-    <img src="https://img.shields.io/badge/GitHub-xyronyxl-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub xyronyxl" />
-  </a>
-  <a href="https://discord.gg/82WFfpaaEX">
-    <img src="https://img.shields.io/badge/Discord-Orbit+CloudByte-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-</p>
-
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
 </p>
+```
