@@ -133,8 +133,3 @@ Your gamemode must have these variables/functions:
 · RandomEx() - Random number generator
 · JOB_SLOT - Attached object slot constant
 ```
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
-</p>
-```
